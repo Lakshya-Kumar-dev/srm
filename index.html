@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  </head>
+  <body style="background-color: lightgreen;">
+   
+      <section>
+       <h1 style="text-align: center;">SRM</h1>
+       <h2>students list</h2>
+       <label>
+        student name:
+        <input type="text" id="student">
+        </label>
+        <label>
+          <br>
+          course
+          <input type="text" id="course">
+          </label>
+          <button onclick="list.innerHTML += '<p>' + student.value  + '-'  +  course.value  + '</p>'">add student</button>
+          <button onclick="list.innerHTML =''" ">clear data </button>
+          <table id="myTable" border="1" ">
+      <tr>
+        <th>Name</th>
+        <th>Course</th>
+      </tr>
+    </table>
+          <div id="list"></div>
+          </section>
+  </body>
+</html>
